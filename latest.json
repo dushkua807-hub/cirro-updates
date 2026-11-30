@@ -1,8 +1,13 @@
 {
-  "versionCode": 40,
-  "versionName": "1.3.24",
-  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.24/Cirro-1.3.24.apk",
-  "sha256": "f5f8fbb1e650bb398a10ea1cbccc33131a774f28e6eed34aaf656016899f7e4f",
-  "sizeBytes": 55161026,
-  "notes": "优化系统媒体控制：仅在歌曲实际播放时补充媒体状态；通知缺失时使用原会话发布播放卡片，并显示歌曲信息和封面。华为控制中心兼容性仍需真机验证。"
+  "versionCode": 42,
+  "versionName": "1.3.26",
+  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.26/Cirro-1.3.26.apk",
+  "apkUrls": [
+    "https://ghfast.top/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.26/Cirro-1.3.26.apk",
+    "https://gh-proxy.org/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.26/Cirro-1.3.26.apk",
+    "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.26/Cirro-1.3.26.apk"
+  ],
+  "sha256": "5d588d6b913cb716f06561309770fb6aeaeb85044c9a86e28e32a91f2e21b76b",
+  "sizeBytes": 55165122,
+  "notes": "验证中国大陆网络下的应用内检查更新和下载；功能与 1.3.25 相同。"
 }
