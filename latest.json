@@ -1,13 +1,13 @@
 {
-  "versionCode": 44,
-  "versionName": "1.3.28",
-  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.28/Xella-1.3.28.apk",
+  "versionCode": 45,
+  "versionName": "1.3.29",
+  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.29/Xella-1.3.29.apk",
   "apkUrls": [
-    "https://ghfast.top/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.28/Xella-1.3.28.apk",
-    "https://gh-proxy.org/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.28/Xella-1.3.28.apk",
-    "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.28/Xella-1.3.28.apk"
+    "https://ghfast.top/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.29/Xella-1.3.29.apk",
+    "https://gh-proxy.org/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.29/Xella-1.3.29.apk",
+    "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.29/Xella-1.3.29.apk"
   ],
-  "sha256": "1015a5a0fd9c87598b42cfaba56b1f42103514dec84a14e64c036de5e8c8e453",
-  "sizeBytes": 54747330,
-  "notes": "修复雷达播放列表封面右上角残留的旧 C 图标，替换为 Xella 的 X 角标。"
+  "sha256": "c7a925481b29fb47af847651979a4f97a5756c8f51967f059200e1466faa84c4",
+  "sizeBytes": 54730946,
+  "notes": "雷达播放列表封面角标改为透明底、二维、对称的数学乘号式 X。"
 }
