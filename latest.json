@@ -1,13 +1,13 @@
 {
-  "versionCode": 46,
-  "versionName": "1.3.30",
-  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.30/Xella-1.3.30.apk",
+  "versionCode": 50,
+  "versionName": "1.3.34",
+  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.34/Xella-1.3.34.apk",
   "apkUrls": [
-    "https://ghfast.top/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.30/Xella-1.3.30.apk",
-    "https://gh-proxy.org/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.30/Xella-1.3.30.apk",
-    "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.30/Xella-1.3.30.apk"
+    "https://ghfast.top/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.34/Xella-1.3.34.apk",
+    "https://gh-proxy.org/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.34/Xella-1.3.34.apk",
+    "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.34/Xella-1.3.34.apk"
   ],
-  "sha256": "eb3d095529a5bc4107d987e89f972ccde8f10ac488f88755d7320e9409c094c7",
-  "sizeBytes": 54603970,
-  "notes": "所有 Xella 品牌图标统一改为公式变量式斜体小写 x：启动器各主题、自适应与单色图标、首页字标和雷达歌单透明角标。"
+  "sha256": "031297a3bb429c6372d24763bf39df1de8575eb72ddb624a7a64434ab1355427",
+  "sizeBytes": 55161026,
+  "notes": "重做默认、Classic、绯红和水池四款立体图标，恢复各自材质与原版背景风格；修复浅色界面图标可见性；未登录向导恢复原版抽象背景与 8:5 比例，xella 字标统一为立体质感。"
 }
