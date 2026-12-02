@@ -1,0 +1,13 @@
+{
+  "versionCode": 52,
+  "versionName": "1.3.36",
+  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.36/Xella-1.3.36.apk",
+  "apkUrls": [
+    "https://ghfast.top/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.36/Xella-1.3.36.apk",
+    "https://gh-proxy.org/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.36/Xella-1.3.36.apk",
+    "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.36/Xella-1.3.36.apk"
+  ],
+  "sha256": "46410690ef3234853d96837c4d6ac1c0391dc21edab16d824fffbd484a5c55ae",
+  "sizeBytes": 55128059,
+  "notes": "重做平板横屏播放页，调整封面、歌词和去人声按钮的位置。Google 彩色和黑白粒子的识曲结果新增纵深动效。"
+}
