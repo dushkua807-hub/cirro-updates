@@ -1,13 +1,13 @@
 {
-  "versionCode": 52,
-  "versionName": "1.3.36",
-  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.36/Xella-1.3.36.apk",
+  "versionCode": 55,
+  "versionName": "1.3.39",
+  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.39/Xella-1.3.39.apk",
   "apkUrls": [
-    "https://ghfast.top/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.36/Xella-1.3.36.apk",
-    "https://gh-proxy.org/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.36/Xella-1.3.36.apk",
-    "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.36/Xella-1.3.36.apk"
+    "https://ghfast.top/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.39/Xella-1.3.39.apk",
+    "https://gh-proxy.org/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.39/Xella-1.3.39.apk",
+    "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.39/Xella-1.3.39.apk"
   ],
-  "sha256": "46410690ef3234853d96837c4d6ac1c0391dc21edab16d824fffbd484a5c55ae",
-  "sizeBytes": 55128059,
-  "notes": "重做平板横屏播放页，调整封面、歌词和去人声按钮的位置。Google 彩色和黑白粒子的识曲结果新增纵深动效。"
+  "sha256": "b7c68eb54033d14e8b02af91b2cf5608daaa6430c7893d789113b9d11fcfe478",
+  "sizeBytes": 55165122,
+  "notes": "修复平板横屏歌词和待播列表空白、重复切换后布局错乱的问题，优化固定分栏和去人声工具的位置。"
 }
