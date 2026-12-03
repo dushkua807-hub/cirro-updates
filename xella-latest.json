@@ -1,13 +1,13 @@
 {
-  "versionCode": 56,
-  "versionName": "1.3.40",
-  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.40/Xella-1.3.40.apk",
+  "versionCode": 57,
+  "versionName": "1.3.41",
+  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.41/Xella-1.3.41.apk",
   "apkUrls": [
-    "https://ghfast.top/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.40/Xella-1.3.40.apk",
-    "https://gh-proxy.org/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.40/Xella-1.3.40.apk",
-    "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.40/Xella-1.3.40.apk"
+    "https://ghfast.top/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.41/Xella-1.3.41.apk",
+    "https://gh-proxy.org/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.41/Xella-1.3.41.apk",
+    "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.41/Xella-1.3.41.apk"
   ],
-  "sha256": "7a78bc7c94a28be1e44ae8b5261175a318e5b55a3fd759589d6fef21401e932f",
-  "sizeBytes": 55165122,
-  "notes": "放大平板横屏右侧封面，完整显示在播放控制上方。修复歌词切到待播列表后再返回时的显示异常，优化面板状态与歌词区域尺寸保持。"
+  "sha256": "e5f594d653320a3eaa8fa7464f3ae89638b9a445d66b387c88b4f16936eb6448",
+  "sizeBytes": 55169218,
+  "notes": "修复歌词切至待播列表再返回后消失的问题，重新建立歌词显示实例。平板大封面保持展开，扩大左侧歌词可用高度并减少下方留白，去人声工具独立放置。"
 }
