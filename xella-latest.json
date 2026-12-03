@@ -1,13 +1,13 @@
 {
-  "versionCode": 55,
-  "versionName": "1.3.39",
-  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.39/Xella-1.3.39.apk",
+  "versionCode": 56,
+  "versionName": "1.3.40",
+  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.40/Xella-1.3.40.apk",
   "apkUrls": [
-    "https://ghfast.top/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.39/Xella-1.3.39.apk",
-    "https://gh-proxy.org/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.39/Xella-1.3.39.apk",
-    "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.39/Xella-1.3.39.apk"
+    "https://ghfast.top/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.40/Xella-1.3.40.apk",
+    "https://gh-proxy.org/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.40/Xella-1.3.40.apk",
+    "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.40/Xella-1.3.40.apk"
   ],
-  "sha256": "b7c68eb54033d14e8b02af91b2cf5608daaa6430c7893d789113b9d11fcfe478",
+  "sha256": "7a78bc7c94a28be1e44ae8b5261175a318e5b55a3fd759589d6fef21401e932f",
   "sizeBytes": 55165122,
-  "notes": "修复平板横屏歌词和待播列表空白、重复切换后布局错乱的问题，优化固定分栏和去人声工具的位置。"
+  "notes": "放大平板横屏右侧封面，完整显示在播放控制上方。修复歌词切到待播列表后再返回时的显示异常，优化面板状态与歌词区域尺寸保持。"
 }
