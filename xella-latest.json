@@ -1,13 +1,13 @@
 {
-  "versionCode": 57,
-  "versionName": "1.3.41",
-  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.41/Xella-1.3.41.apk",
+  "versionCode": 70,
+  "versionName": "1.3.55",
+  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.55/Xella-1.3.55.apk",
   "apkUrls": [
-    "https://ghfast.top/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.41/Xella-1.3.41.apk",
-    "https://gh-proxy.org/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.41/Xella-1.3.41.apk",
-    "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.41/Xella-1.3.41.apk"
+    "https://ghfast.top/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.55/Xella-1.3.55.apk",
+    "https://gh-proxy.org/https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.55/Xella-1.3.55.apk",
+    "https://github.com/dushkua807-hub/cirro-updates/releases/download/v1.3.55/Xella-1.3.55.apk"
   ],
-  "sha256": "e5f594d653320a3eaa8fa7464f3ae89638b9a445d66b387c88b4f16936eb6448",
-  "sizeBytes": 55169218,
-  "notes": "修复歌词切至待播列表再返回后消失的问题，重新建立歌词显示实例。平板大封面保持展开，扩大左侧歌词可用高度并减少下方留白，去人声工具独立放置。"
+  "sha256": "2387a4cf17d054cf96291ba32cb4e706bdad2dd138552b529099b108066e698a",
+  "sizeBytes": 105324810,
+  "notes": "播放 MV 时清空当前音乐会话，底栏继续显示实时视频。调整 MV 展开与收起，默认使用源站提供的最高分辨率，并减少重复画质查询。"
 }
