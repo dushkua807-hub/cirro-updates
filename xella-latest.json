@@ -1,13 +1,13 @@
 {
-  "versionCode": 97,
-  "versionName": "2.0.07",
-  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v2.0.07/Xella-2.0.07.apk",
+  "versionCode": 99,
+  "versionName": "2.0.09",
+  "apkUrl": "https://github.com/dushkua807-hub/cirro-updates/releases/download/v2.0.09/Xella-2.0.09.apk",
   "apkUrls": [
-    "https://ghfast.top/https://github.com/dushkua807-hub/cirro-updates/releases/download/v2.0.07/Xella-2.0.07.apk",
-    "https://gh-proxy.org/https://github.com/dushkua807-hub/cirro-updates/releases/download/v2.0.07/Xella-2.0.07.apk",
-    "https://github.com/dushkua807-hub/cirro-updates/releases/download/v2.0.07/Xella-2.0.07.apk"
+    "https://ghfast.top/https://github.com/dushkua807-hub/cirro-updates/releases/download/v2.0.09/Xella-2.0.09.apk",
+    "https://gh-proxy.org/https://github.com/dushkua807-hub/cirro-updates/releases/download/v2.0.09/Xella-2.0.09.apk",
+    "https://github.com/dushkua807-hub/cirro-updates/releases/download/v2.0.09/Xella-2.0.09.apk"
   ],
-  "sha256": "860d127053b6e35505bb2977e4bce1955bc0c9d8b90c8d8edccaf281d4015e90",
-  "sizeBytes": 105390346,
-  "notes": "设置 → 个性化新增「智能过渡（淡出淡入）」。开启后，歌曲自动切换时上一首淡出，下一首淡入。"
+  "sha256": "d14ed5bf7be8b270b9f66f23f8405b4ef62c873e67e39774880d29224c058f73",
+  "sizeBytes": 105394442,
+  "notes": "修复「设置 → 个性化」打开时的闪退。改进异常记录，区分个性化页面异常与 MV 播放异常，并修正错误的旧版本号显示。"
 }
